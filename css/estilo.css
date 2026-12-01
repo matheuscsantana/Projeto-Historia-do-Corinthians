@@ -30,7 +30,9 @@ body {
 }
 
 section {
-    margin-bottom: 40px;
+    margin-bottom: 50px;
+    margin: 10px;
+    padding: 10 px;
     text-align: justify;
     font-family: 'Yanone Kaffeesatz';
 }
@@ -43,6 +45,7 @@ header img {
     opacity: 100%;
     border: none;
     display: block;
+    margin: 0;
 }
 
 /* ========== TITULOS ========== */
@@ -51,14 +54,14 @@ h1 {
     color: #000000;
     font-family: 'Yanone Kaffeesatz';
     font-weight: 900;
-    padding: 5px;
-    background-color: #b8a22b;
+    padding: 10px;
+    background-color: #f0d332;
     text-align: center;
 }
 
 h2 {
     color: #000000;
-    background-color: #4b5eb4;
+    background-color: #5d74dd;
     padding: 5px;
     margin-bottom: 20px;
 }
@@ -66,13 +69,14 @@ h2 {
 /* ========== TEXTOS ========== */
 p {
     line-height: 30px;
+    font-size: 20px;
     text-align: justify;
     margin: 10px 0;
 }
 
 a {
     text-decoration: none;
-    color: #4b5eb4;
+    color: #5d74dd;
 }
 
 .negrito {
@@ -84,7 +88,7 @@ a {
 }
 
 .amarelo {
-    color: #b8a22b;
+    color: #c5ad25;
     font-weight: bold;
 }
 
@@ -94,7 +98,7 @@ a {
 
 .topico {
     font-weight: bold;
-    color: #4b5eb4;
+    color: #5d74dd;
 }
 
 .linha {
@@ -103,16 +107,16 @@ a {
     padding: 10px;
     margin-top: 15px;
     border-radius: 2px;
-    border-left: 4px solid #4b5eb4;
+    border-left: 4px solid #5d74dd;
 }
 
 /* ========== IMAGENS ========== */
 img {
     display: block;
     margin: 20px auto;
-    width: 80%;
+    width: 100%;
     height: auto;
-    border: 3px solid #000000;
+    border: 1px solid #000000;
     border-radius: 2px;
 }
 
@@ -147,7 +151,7 @@ img {
 .menu-lateral h3 {
     font-size: 22px;
     color: #000000;
-    background-color: #4b5eb4;
+    background-color: #5d74dd;
     padding: 4px;
     font-weight: bold;
 }
@@ -155,20 +159,21 @@ img {
 .menu-lateral ul {
     list-style: none;
     padding: 5px;
-    font-size: 18px;
+    font-size: 20px;
 }
 
 .menu-lateral a {
     display: block;
-    padding: 5px 3px;
+    padding: 8px 5px;
+    margin: -4px;
     color: #000000;
     font-weight: normal;
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid #a1a1a1;
 }
 
 /* ========== MENU DE TÍTULOS ========== */
 .menu-titulos {
-    width: 200px;
+    width: 250px;
     background: #ffffff;
     font-family: 'Yanone Kaffeesatz', sans-serif;
     box-sizing: border-box;
@@ -180,22 +185,21 @@ img {
 .menu-titulos h3 {
     font-size: 22px;
     color: #000000;
-    background-color: #4b5eb4;
+    background-color: #5d74dd;
     padding: 4px;
-    margin: 0;
     font-weight: bold;
 }
 
 .menu-titulos ul {
     list-style: none;
-    padding: 10px;
-    font-size: 30px;
+    padding: 5px;
+    font-size: 20px;
 }
 
 .menu-titulos li {
-    padding: 5px 0;
-    font-size: 16px;
-    border-bottom: 1px solid #eee;
+    padding: 8px 5px;
+    margin: -3px;
+    border-bottom: 1px solid #a1a1a1;
 }
 
 /* ========== ÁREA DE CONTEÚDO BRASILEIRO ========== */
@@ -203,9 +207,7 @@ img {
     flex: 1;
     max-width: 750px;
     background: #ffffff;
-    padding: 15px;
     font-family: 'Yanone Kaffeesatz';
-    font-size: 20px;
 }
 
 /* ========== MAIN ========== */
