@@ -9,7 +9,7 @@ O objetivo do projeto é demonstrar conhecimento em HTML, CSS, organização de 
 
 🔗 [Acesse o site](https://matheuscsantana.github.io/Projeto-Historia-do-Corinthians/)
 
-![Prévia do site](fotosite.png)
+![Prévia do site](fotosite.png?v=2)
 ---------------
 
 ------------------
