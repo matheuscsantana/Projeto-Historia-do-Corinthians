@@ -62,16 +62,19 @@ Durante o desenvolvimento deste projeto, foram praticados:
 ---------------
 
 ----------------------------
-## Como visualizar o projeto
+## Como o projeto
 
-Basta abrir o arquivo **index.html** no navegador.
+Basta abrir o arquivo `index.html` no navegador.
 
-Ou acessar pelo link do GitHub Pages após publicação.
+Ou acesse o site publicado pelo GitHub Pages:
+
+🔗 [Acesse o site](https://matheuscsantana.github.io/Projeto-Historia-do-Corinthians/)
 ----------------------------
 
 --------
 ## Autor
 
-**Matheus**  
-Projeto criado para estudo e portfólio pessoal.
+Matheus
+
+Projeto desenvolvido para estudo e portfólio pessoal.
 --------
