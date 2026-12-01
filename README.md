@@ -34,12 +34,17 @@ O objetivo do projeto é demonstrar conhecimento em HTML, CSS, organização de 
 -------------------------
 
 -----------------------
+
 ## Estrutura do projeto
+
+```text
 ├── index.html
 ├── README.md
 ├── css/
 │   └── estilo.css
 └── imagens/
+```
+
 -----------------------
 
 ---------------
